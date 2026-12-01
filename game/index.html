@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KEBUN SENJA — Sunset Harvest Garden</title>
+<style>
+  body {
+    margin: 0;
+    background: #2b1a0e;
+    color: #ffe9c9;
+    font-family: Georgia, 'Times New Roman', serif;
+    text-align: center;
+  }
+  canvas {
+    display: block;
+    margin: 0 auto;
+    max-width: 1280px;
+    width: 100%;
+    height: auto;
+    cursor: none;
+    background: #ffb26b;
+  }
+  .help {
+    max-width: 1280px;
+    margin: 10px auto 24px;
+    padding: 0 16px;
+    font-family: sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: left;
+  }
+  .help b { color: #ffd21f; }
+</style>
+</head>
+<body>
+<canvas id="game-canvas" width="1280" height="720"></canvas>
+<div class="help">
+  <b>KEBUN SENJA — Sunset Harvest Garden.</b> Tanam benih di 24 bedeng, siram
+  dengan gembor setiap hari, dan panen saat tanaman dewasa. Tiap tanaman punya
+  jadwal panen sendiri — wortel cepat, labu lambat tapi mahal — dan tiap musim
+  memberi bonus pada tanaman favoritnya: tomat di Semi, bunga matahari di Panas,
+  wortel dan labu di Gugur. Jual panen untuk membeli benih baru.
+  <br><b>Kontrol:</b> klik bedeng untuk tanam / siram / panen · tombol 1–4 pilih
+  benih · W atau 5 gembor · Spasi akhiri hari · H panen semua yang siap · M suara.
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
